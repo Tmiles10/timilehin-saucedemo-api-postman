@@ -1,0 +1,22 @@
+cat << 'EOF' > README.md
+# Toolshop API Postman Collection
+
+Postman collection for user management flows in the Practice Software Testing Toolshop API  
+Base URL: https://api.practisesoftwaretesting.com
+
+Endpoints covered:
+- Register new user (POST /users/register)
+- Login (POST /users/login) – stores Bearer token
+- Change password (authenticated update on user profile)
+- Negative test cases (duplicate email, missing fields, invalid data, unauthorized)
+
+### How to use
+
+1. Open Postman
+2. File → Import → Upload Files → select the .postman_collection.json file
+3. (Optional) Import the environment file
+4. Run requests in order: Register/Login → Change Password
+
+Timilehin – Lagos, Nigeria  
+March 2026
+EOF
